@@ -46,4 +46,4 @@ general:
 underwater: 0
    ```
 
-Alternatively, if you have a flat bottom or deterministic number or type of blocks for every island, then you can adjust the handicap in the **schematicsection** of _config.yml_ to discount the extra blocks players have when they start.
+   Alternatively, if you have a flat bottom or deterministic number or type of blocks for every island, then you can adjust the handicap in the **schematicsection** of _config.yml_ to discount the extra blocks players have when they start.
