@@ -17,13 +17,13 @@ If you still want to change the sea bottom, you can by following these instructi
 4. Run the server
 5. Generate the AcidIsland world using Multiverse and CleanRoomGenerator. Instructions are on the Bukkit CleanRoomGenerator page. For example:
 
-*/mvcreate AcidIsland normal -g CleanroomGenerator:49,water*
+**/mvcreate AcidIsland normal -g CleanroomGenerator:49,water**
 
 This will create a bedrock bottom 1 block deep and 49 blocks of water above it. The amount of water should be 1 less than your sea level setting.
 
 6. If you are using the new nether (island nether) then you MUST also create the AcidIsland_nether with this command:
 
-mvcreate AcidIsland_nether nether -g CleanroomGenerator:.
+**mvcreate AcidIsland_nether nether -g CleanroomGenerator:.**
 
 7. Once you have done that edit the AcidIsland config.yml file and add the useowngenerator:true line in the general section like this:
 
@@ -46,4 +46,4 @@ You will now have a bedrock base on your sea bottom.
 underwater: 0
 ```
 
-Alternatively, if you have a flat bottom or deterministic number or type of blocks for every island, then you can adjust the handicap in the *schematicsection* of /config.yml/ to discount the extra blocks players have when they start.
+Alternatively, if you have a flat bottom or deterministic number or type of blocks for every island, then you can adjust the handicap in the **schematicsection** of _config.yml_ to discount the extra blocks players have when they start.
