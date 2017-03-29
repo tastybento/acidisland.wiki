@@ -4,6 +4,22 @@ The FAQ for AcidIsland is the same (mostly) as it is for ASkyBlock.
 
 # AcidIsland Specific Questions
 
+## Maven repository
+```
+<dependency>
+  <groupId>com.wasteofplastic</groupId>
+  <artifactId>acidisland</artifactId>
+  # For the version, use the latest version available
+  <version>3.0.6.1</version>
+</dependency>
+
+<repository>
+  <id>bintray-tastybento-maven-repo</id>
+  <name>bintray</name>
+  <url>http://dl.bintray.com/tastybento/maven-repo</url>
+</repository>
+```
+
 ## How do I change the sea bottom?
 There is no sea bottom in AcidIsland for these reasons:
 1. It allows items to fall through
