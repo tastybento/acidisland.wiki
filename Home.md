@@ -10,7 +10,7 @@ The FAQ for AcidIsland is the same (mostly) as it is for ASkyBlock.
   <groupId>com.wasteofplastic</groupId>
   <artifactId>acidisland</artifactId>
   # For the version, use the latest version available
-  <version>3.0.6.1</version>
+  <version>3.0.6.2</version>
 </dependency>
 
 <repository>
